@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-perso: oklch(59.2% 0.249 0.584);
+    --color-perso1: #e34620;
+    --color-perso2: #590011;
+    --color-perso3: #04006B;
+    --color-perso4: #663333;
+    --color-perso5: #3F4E69;
+    --color-perso6: #dd4497;
+    --color-perso7: #444bdd;
+    --color-perso8: #ddd644;
+    --color-perso9: #BFBFBF;
+}
+
+.hidden-text {
+    @apply invisible;
+    transition: 0s ease 0s;
+}
+
+.group:hover .hidden-text {
+    @apply visible;
+    transition: 0s linear 0.4s;
+}
