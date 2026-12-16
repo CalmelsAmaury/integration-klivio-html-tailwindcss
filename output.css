@@ -343,11 +343,20 @@
   .h-\[450px\] {
     height: 450px;
   }
+  .h-\[484\.9\] {
+    height: 484.9;
+  }
+  .h-\[484\.9px\] {
+    height: 484.9px;
+  }
   .h-\[700px\] {
     height: 700px;
   }
   .h-\[776px\] {
     height: 776px;
+  }
+  .h-auto {
+    height: auto;
   }
   .h-full {
     height: 100%;
@@ -426,6 +435,12 @@
   }
   .w-\[724px\] {
     width: 724px;
+  }
+  .w-\[1676\] {
+    width: 1676;
+  }
+  .w-\[1676px\] {
+    width: 1676px;
   }
   .w-full {
     width: 100%;
