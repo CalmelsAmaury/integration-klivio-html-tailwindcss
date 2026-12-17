@@ -13,48 +13,48 @@
     <title>Klivio | Formations sur le développement personnel</title>
 </head>
 
-<body class="font-[Montserrat] font-bold bg-white dark:bg-gray-800 text-black dark:text-white w-screen">
+<body class="font-[Montserrat] font-bold bg-white dark:bg-gray-800 text-black dark:text-white">
     <header class="grid grid-cols-3 min-h-16 max-h-24 inset-0 w-[80%] justify-self-center fixed rounded-2xl m-4 z-50 p-2 pl-6 pr-6 backdrop-blur-xl bg-white/50 dark:bg-gray-950/50 text-black dark:text-white text-xl items-center">
-        <div class="flex justify-self-start">
+        <div class="hidden sm:flex justify-self-start">
             <button class="cursor-pointer hover:text-perso6">Les formations</button>
         </div>
-        <div class="flex justify-self-center">
+        <div class="flex col-start-1 sm:col-start-2 justify-self-center">
             <img class="max-h-12 h-11" src="maquette/Icons/logo.svg" alt="Logo de KLIVIO">
         </div>
-        <div class="flex p-5 pt-0 pb-0 gap-2 justify-self-end">
+        <div class="hidden sm:flex p-5 pt-0 pb-0 gap-2 justify-self-end">
             <input class="w-44 placeholder:text-black dark:placeholder:text-white bg-white dark:bg-gray-900 rounded-full opacity-70 p-1 pl-5 pr-5"  type="search" id="recherche" placeholder="Rechercher">
             <button class="relative -ml-10 p-1 pl-1.5 pr-1.5 rounded-full cursor-pointer shrink-0"><img src="maquette/Icons/loupe.svg" alt="icone d'une loupe pour effectuer la rechercher"></button>
             <button class="p-1 pl-3 pr-3 cursor-pointer hover:text-perso6">Connexion</button>
             <button class="rounded-full bg-perso6 text-white p-1 pl-3 pr-3 cursor-pointer transition duration-200 ease-in-out hover:scale-110">Inscription</button>
         </div>
-        <button class="block sm:hidden" id="toggle"><img src="maquette/Icons/toggle.png" alt="icone de trois trait pour ouvrir un menu déroulant"></button>
+        <button class="flex sm:hidden col-start-3 justify-self-end" id="toggle"><img src="maquette/Icons/toggle.png" alt="icone de trois trait pour ouvrir un menu déroulant"></button>
     </header>
-    <main class="m-6 mt-16 rounded-2xl">
-        <section class="relative grid w-full h-[170dvh] gap-0 mb-0 pb-0 bg-perso5/20 dark:bg-perso5/20 rounded-2xl shrink-0">
-            <img class="hidden sm:block fetchpriority=high absolute h-[484.9px] w-full rounded-t-2xl shrink-0" src="maquette/bg-header.png" alt="Image de fond avec une femme dans une grande pièce assise sur une chaise regardant son ordinateur">
-            <img class="block sm:hidden fetchpriority=high absolute h-194 w-181 rounded-t-2xl shrink-0" src="maquette/bg-mobile.png" alt="Image de fond avec une femme dans une grande pièce assise sur une chaise regardant son ordinateur">
-            <div class="absolute inset-0 bg-black/40 h-[484.9px] backdrop-blur-xs rounded-t-2xl shrink-0"></div>
-            <div class="relative h-[484.9px] text-center justify-center content-center">
-                <h1 class="font-['Archivo_Black'] text-white text-7xl first-letter:bg-clip-text first-letter:text-transparent first-letter:bg-linear-to-b first-letter:from-green-400 first-letter:to-cyan-500">KLIVIO, L'ALLIÉ DE VOTRE PROGRESSION</h1>
+    <main class="m-4 sm:m-6 mt-16 rounded-2xl">
+        <section class="relative grid w-full sm:h-[170dvh] gap-0 mb-0 pb-0 bg-perso5/20 dark:bg-perso5/20 rounded-2xl shrink-0">
+            <img class="hidden sm:block fetchpriority=high absolute aspect-1676/450 h-[484.9px] w-full rounded-t-2xl shrink-0" src="maquette/bg-header.png" alt="Image de fond avec une femme dans une grande pièce assise sur une chaise regardant son ordinateur">
+            <img class="block sm:hidden fetchpriority=high absolute aspect-776/724 h-auto w-full rounded-t-2xl shrink-0" src="maquette/bg-mobile.png" alt="Image de fond avec une femme dans une grande pièce assise sur une chaise regardant son ordinateur">
+            <div class="absolute inset-0 bg-black/40 aspect-776/724 sm:aspect-1676/450 h-auto sm:h-[484.9px] backdrop-blur-xs rounded-t-2xl shrink-0"></div>
+            <div class="relative aspect-776/724 sm:aspect-1676/450 w-full h-auto sm:h-[484.9px] text-center justify-center content-center">
+                <h1 class="font-['Archivo_Black'] text-white text-4xl first-letter:bg-clip-text first-letter:text-transparent first-letter:bg-linear-to-b first-letter:from-green-400 first-letter:to-cyan-500">KLIVIO, L'ALLIÉ DE VOTRE PROGRESSION</h1>
             </div>
-            <div class="flex flex-col h-full w-full items-center justify-between dark:text-white gap-0 mt-0 pt-0">
-                <button class="w-48 h-14 justify-self-center top-0 transition duration-200 ease-in-out hover:scale-130 text-gray-300 hover:text-white bg-black dark:bg-gray-950/60 hover:bg-perso7 rounded-xl p-2.5 pr-6 pl-6 cursor-pointer">En savoir plus</button>
-                <h2 class="font-['Archivo_Black'] text-[150px] mb-16 leading-none w-full snap-center">LES MEILLEURS FORMATIONS SUR LE DÉVELOPPEMENT PERSONNEL</h2>
+            <div class="flex flex-col h-full w-full items-center justify-around sm:justify-between dark:text-white gap-5 sm:gap-0 mt-0 p-5 sm:pt-0">
+                <button class="order-2 sm:w-48 sm:h-14 justify-self-center top-0 transition duration-200 ease-in-out hover:scale-130 text-gray-300 hover:text-white bg-black dark:bg-gray-950/60 hover:bg-perso7 rounded-xl p-2.5 pr-6 pl-6 cursor-pointer">En savoir plus</button>
+                <h2 class="font-['Archivo_Black'] text-3xl sm:text-[150px] sm:mb-16 leading-none w-full snap-center wrap-break-word">LES MEILLEURS FORMATIONS SUR LE DÉVELOPPEMENT PERSONNEL</h2>
             </div>
         </section>
-        <section class="p-6 py-0">
-            <h2 class="font-['Archivo_Black'] text-7xl mb-10 mt-10 text-perso6 text-start">Les formations populaires</h2>
-            <div class="flex items-center w-full gap-4">
-                <article class="flex items-stretch gap-3 w-4/5 border-2 border-perso6 rounded-4xl p-2">
-                    <div class="flex flex-col flex-1 gap-4 h-[700px] text-2xl items-center text-center bg-perso5/20 p-4 rounded-4xl transition-all duration-200 ease-in-out hover:flex-2 hover:bg-perso6">
-                        <h3 class=" flex flex-col w-[248.5px]">PARLER EN PUBLIC</h3>
+        <section class="sm:p-6 py-0">
+            <h2 class="font-['Archivo_Black'] text-4xl sm:text-7xl mb-10 mt-10 text-perso6 text-center sm:text-start">Les formations populaires</h2>
+            <div class="flex flex-col sm:flex-row items-center w-full gap-4">
+                <article class="grid grid-cols-2 grid-rows-2 sm:flex sm:flex-row items-stretch gap-3 sm:w-4/5 border-2 border-perso6 rounded-4xl p-2">
+                    <div class="flex flex-col flex-1 gap-4 h-[40vh] sm:h-[700px] text-xs sm:text-2xl items-center text-center bg-perso5/20 p-4 rounded-4xl transition-all duration-200 ease-in-out hover:flex-2 hover:bg-perso6">
+                        <h3 class=" flex flex-col w-full sm:w-[248.5px]">PARLER EN PUBLIC</h3>    
                         <img class="w-full" src="maquette/img-course.png" alt="image à couleur unie verte">
-                        <div class="w-[248.5px]">
+                        <div class="w-full sm:w-full sm:w-[248.5px]">
                             <div class="">
                                 <span class="">15,99 €</span>
                                 <span class="">60 €</span>
                             </div>
-                            <p>Sonia Lefèvre | Coach prise de parole</p>
+                            <p class="">Sonia Lefèvre | Coach prise de parole</p>
                             <div class="flex flex-row scale-50">
                                 <img class="w-6 h-6" src="maquette/Icons/star1.png" alt="Une étoile pour la note de la formation">
                                 <img class="w-6 h-6" src="maquette/Icons/star1.png" alt="Une étoile pour la note de la formation">
@@ -65,10 +65,10 @@
                             <p>Gagnez en aisance et captez votre auditoire</p>
                         </div>
                     </div>
-                    <div class="flex flex-col flex-1 gap-4 h-[700px] text-2xl items-center text-center bg-perso5/20 p-4 rounded-4xl transition-all duration-200 ease-in-out hover:flex-2 hover:bg-perso6">
-                        <h3 class=" w-[248.5px]">GÉRER LE STRESS</h3>
+                    <div class="flex flex-col flex-1 gap-4 h-[40vh] sm:h-[700px] text-xs sm:text-2xl items-center text-center bg-perso5/20 p-4 rounded-4xl transition-all duration-200 ease-in-out hover:flex-2 hover:bg-perso6">
+                        <h3 class=" w-full sm:w-[248.5px]">GÉRER LE STRESS</h3>
                         <img class="w-full" src="maquette/img-course.png" alt="image à couleur unie verte">
-                        <div class="w-[248.5px]">
+                        <div class="w-full sm:w-[248.5px]">
                             <div class="prix">
                                 <span class="prix-actuel">15,99 €</span>
                                 <span class="ancien-prix">60 €</span>
@@ -84,10 +84,10 @@
                             <p>Apprenez à rester serein face aux défis</p>
                         </div>
                     </div>
-                    <div class="flex flex-col flex-1 gap-4 h-[700px] text-2xl items-center text-center bg-perso5/20 p-4 rounded-4xl transition-all duration-200 ease-in-out hover:flex-2 hover:bg-perso6">
-                        <h3 class=" w-[248.5px]">TRAVAILLER EN ÉQUIPE</h3>
+                    <div class="flex flex-col flex-1 gap-4 h-[40vh] sm:h-[700px] text-xs sm:text-2xl items-center text-center bg-perso5/20 p-4 rounded-4xl transition-all duration-200 ease-in-out hover:flex-2 hover:bg-perso6">
+                        <h3 class=" w-full sm:w-[248.5px]">TRAVAILLER EN ÉQUIPE</h3>
                         <img class="w-full" src="maquette/img-course.png" alt="image à couleur unie verte">
-                        <div class="w-[248.5px]">
+                        <div class="w-full sm:w-[248.5px]">
                             <div class="prix">
                                 <span class="prix-actuel">15,99 €</span>
                                 <span class="ancien-prix">60 €</span>
@@ -103,10 +103,10 @@
                             <p>Collaborez efficacement, même à distance</p>
                         </div>
                     </div>
-                    <div class="flex flex-col flex-1 gap-4 h-[700px] text-2xl items-center text-center bg-perso5/20 p-4 rounded-4xl transition-all duration-200 ease-in-out hover:flex-2 hover:bg-perso6">
-                        <h3 class=" w-[248.5px]">GÉRER SON TEMPS</h3>
+                    <div class="flex flex-col flex-1 gap-4 h-[40vh] sm:h-[700px] text-xs sm:text-2xl items-center text-center bg-perso5/20 p-4 rounded-4xl transition-all duration-200 ease-in-out hover:flex-2 hover:bg-perso6">
+                        <h3 class=" w-full sm:w-[248.5px]">GÉRER SON TEMPS</h3>
                         <img class="w-full" src="maquette/img-course.png" alt="image à couleur unie verte">
-                        <div class="w-[248.5px]">
+                        <div class="w-full sm:w-[248.5px]">
                             <div class="prix">
                                 <span class="prix-actuel">15,99 €</span>
                                 <span class="ancien-prix">60 €</span>
@@ -123,18 +123,18 @@
                         </div>
                     </div>
                 </article>
-                <button class="w-1/5 cursor-pointer justify-center h-[700px] bg-perso5/20 rounded-4xl hover:bg-perso7 text-4xl font-['Archivo_Black']">VOIR PLUS DE FORMATIONS</button>
+                <button class="w-full sm:w-1/5 p-4 cursor-pointer justify-center h-auto sm:h-[700px] bg-perso5/20 rounded-4xl hover:bg-perso7 text-4xl font-['Archivo_Black']">VOIR PLUS DE FORMATIONS</button>
             </div>
         </section>
-        <section class="p-6 pt-0">
-                <h2 class="font-['Archivo_Black'] text-7xl mb-10 mt-10 text-perso6 text-end">Les formations récentes</h2>
-            <div class="flex items-center w-full gap-4 ">
-                <button class="w-1/5 cursor-pointer justify-center h-[700px] bg-perso5/20 rounded-4xl hover:bg-perso7 text-4xl font-['Archivo_Black']">VOIR PLUS DE FORMATIONS</button>
-                <article class="flex gap-3 w-4/5 justify-self-end border-2 border-perso6 rounded-4xl p-2">
-                    <div class="group flex flex-col flex-1 gap-4 h-[700px] text-2xl items-center text-center bg-perso5/20 p-4 rounded-4xl transition-all duration-200 ease-in-out hover:flex-2 hover:bg-perso6">
-                        <h3 class=" w-[248.5px]">MIEUX COMMUNIQUER</h3>
+        <section class="sm:p-6 pt-0">
+                <h2 class="font-['Archivo_Black'] text-4xl sm:text-7xl mb-10 mt-10 text-perso6 text-center sm:text-end">Les formations récentes</h2>
+            <div class="flex flex-col sm:flex-row items-center w-full gap-4 ">
+                <button class="order-2 w-full sm:w-1/5 cursor-pointer justify-center h-auto sm:h-[700px] bg-perso5/20 rounded-4xl hover:bg-perso7 text-4xl font-['Archivo_Black']">VOIR PLUS DE FORMATIONS</button>
+                <article class="grid grid-cols-2 grid-rows-2 sm:flex sm:flex-row gap-3 sm:w-4/5 justify-self-end border-2 border-perso6 rounded-4xl p-2">
+                    <div class="flex flex-col flex-1 gap-4 h-[40vh] sm:h-[700px] text-xs sm:text-2xl items-center text-center bg-perso5/20 p-4 rounded-4xl transition-all duration-200 ease-in-out hover:flex-2 hover:bg-perso6">
+                        <h3 class=" w-full sm:w-[248.5px]">MIEUX COMMUNIQUER</h3>
                         <img class="w-full" src="maquette/img-course.png" alt="image à couleur unie verte">
-                        <div class="w-[248.5px]">
+                        <div class="w-full sm:w-[248.5px]">
                             <div class="">
                                 <span class="">15,99 €</span>
                                 <span class="">60 €</span>
@@ -147,13 +147,13 @@
                                 <img class="w-6 h-6" src="maquette/Icons/star1.png" alt="Une étoile pour la note de la formation">
                                 <img class="w-6 h-6" src="maquette/Icons/star1.png" alt="Une étoile pour la note de la formation">
                             </div>
-                            <p class="hidden group-hover:block">Améliorez vos échanges et votre impact relationnel</p>
+                            <p>Améliorez vos échanges et votre impact relationnel</p>
                         </div>
                     </div>
-                    <div class="flex flex-col flex-1 gap-4 h-[700px] text-2xl items-center text-center bg-perso5/20 p-4 rounded-4xl transition-all duration-200 ease-in-out hover:flex-2 hover:bg-perso6">
-                        <h3 class=" w-[248.5px]">MAÎTRISER SES ÉMOTIONS</h3>
+                    <div class="flex flex-col flex-1 gap-4 h-[40vh] sm:h-[700px] text-xs sm:text-2xl items-center text-center bg-perso5/20 p-4 rounded-4xl transition-all duration-200 ease-in-out hover:flex-2 hover:bg-perso6">
+                        <h3 class=" w-full sm:w-[248.5px]">MAÎTRISER SES ÉMOTIONS</h3>
                         <img class="w-full" src="maquette/img-course.png" alt="image à couleur unie verte">
-                        <div class="w-[248.5px]">
+                        <div class="w-full sm:w-[248.5px]">
                             <div class="prix">
                                 <span class="prix-actuel">15,99 €</span>
                                 <span class="ancien-prix">60 €</span>
@@ -169,10 +169,10 @@
                             <p>Développez calme et intelligence émotionnelle</p>
                         </div>
                     </div>
-                    <div class="flex flex-col flex-1 gap-4 h-[700px] text-2xl items-center text-center bg-perso5/20 p-4 rounded-4xl transition-all duration-200 ease-in-out hover:flex-2 hover:bg-perso6">
-                        <h3 class="w-[248.5px]">RÉSOUDRE LES PROBLÈMES</h3>
+                    <div class="flex flex-col flex-1 gap-4 h-[40vh] sm:h-[700px] text-xs sm:text-2xl items-center text-center bg-perso5/20 p-4 rounded-4xl transition-all duration-200 ease-in-out hover:flex-2 hover:bg-perso6">
+                        <h3 class="w-full sm:w-[248.5px]">RÉSOUDRE LES PROBLÈMES</h3>
                         <img class="w-full" src="maquette/img-course.png" alt="image à couleur unie verte">
-                        <div class="w-[248.5px]">
+                        <div class="w-full sm:w-[248.5px]">
                             <div class="prix">
                                 <span class="prix-actuel">15,99 €</span>
                                 <span class="ancien-prix">60 €</span>
@@ -188,10 +188,10 @@
                             <p>Analysez, décidez et trouvez des solutions durables</p>
                         </div>
                     </div>
-                    <div class="flex flex-col flex-1 gap-4 h-[700px] text-2xl items-center text-center bg-perso5/20 p-4 rounded-4xl transition-all duration-200 ease-in-out hover:flex-2 hover:bg-perso6">
-                        <h3 class="w-[248.5px]">LEADERSHIP POSITIF</h3>
+                    <div class="flex flex-col flex-1 gap-4 h-[40vh] sm:h-[700px] text-xs sm:text-2xl items-center text-center bg-perso5/20 p-4 rounded-4xl transition-all duration-200 ease-in-out hover:flex-2 hover:bg-perso6">
+                        <h3 class="w-full sm:w-[248.5px]">LEADERSHIP POSITIF</h3>
                         <img class="w-full" src="maquette/img-course.png" alt="image à couleur unie verte">
-                        <div class="w-[248.5px]">
+                        <div class="w-full sm:w-[248.5px]">
                             <div class="prix">
                                 <span class="prix-actuel">15,99 €</span>
                                 <span class="ancien-prix">60 €</span>
@@ -211,10 +211,10 @@
             </div>
         </section>
         <section id="avis-clients">
-            <div class="flex flex-col p-6 mt-36">
-                <h2 class="font-['Archivo_Black'] pb-6   text-center text-7xl text-perso7">AVIS CLIENTS</h2>
-                <article class="grid grid-cols-2 grid-rows-2 gap-14 w-full">
-                    <div class="group col-start-1 row-start-1 row-span-full flex flex-col bg-perso5 p-10 w-full h-[45%] rounded-2xl hover:h-full transition-all duration-0.4 justify-items-start">
+            <div class="flex flex-col p-6 mt-10 sm:mt-36">
+                <h2 class="font-['Archivo_Black'] pb-6 text-center text-4xl sm:text-7xl text-perso7">AVIS CLIENTS</h2>
+                <article class="grid grid-cols-1 sm:grid-cols-2 grid-rows-2 gap-4 sm:gap-14 w-full">
+                    <div class="group col-start-1 row-start-1 row-span-1 sm:row-span-full flex flex-col bg-perso5 p-4 sm:p-10 w-full h-auto sm:h-[45%] rounded-2xl sm:hover:h-full transition-all duration-0.4 justify-items-start">
                         <div class="flex h-full group-hover:h-1/2">
                             <img class=" w-32 h-32 rounded-full border-4 border-perso7" src="maquette/juliette.png" alt="Photo de Juliette qui regarde la camera en souriant">
                             <div class=" flex flex-col items-center h-32 justify-around w-full">
@@ -229,11 +229,11 @@
                                 </div>
                             </div>
                         </div>
-                        <p class="hidden-text text-4xl">J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets
+                        <p class="sm:hidden-text text-2xl sm:text-4xl">J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets
                             pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est claire
                             et la progression est motivante parfait pour se former en autonomie.</p>
                     </div>
-                    <div class="group col-start-2 row-start-1 row-span-full flex flex-col bg-perso5 p-10 w-full h-[45%] rounded-2xl hover:h-full transition-all duration-0.4 justify-items-start">
+                    <div class="group col-start-1 sm:col-start-2 row-start-2 sm:row-start-1 row-span-1 sm:row-span-full flex flex-col bg-perso5 p-4 sm:p-10 w-full h-auto sm:h-[45%] rounded-2xl sm:hover:h-full transition-all duration-0.4 justify-items-start">
                         <div class=" flex h-full group-hover:h-1/2">
                             <img class="w-32 h-32 rounded-full border-perso7 border-4" src="maquette/camille.png" alt="Photo de Camille qui regarde le sol, elle est vétue d'un chapeau ">
                             <div class="flex flex-col items-center h-32 justify-around w-full">
@@ -248,7 +248,7 @@
                                 </div>
                             </div>
                         </div>
-                        <p class="hidden-text text-4xl">Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et
+                        <p class="sm:hidden-text text-2xl sm:text-4xl">Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et
                             les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser
                             rapidement.</p>
                     </div>
@@ -256,10 +256,10 @@
             </div>
         </section>
         <section id="container-avantages">
-            <div class="flex p-6 bg-perso5/20 rounded-2xl mt-36 h-[70dvh]">
-                <div class="flex flex-col items-center w-3/5 shrink-0">
-                    <h2 class="font-['Archivo_Black'] text-7xl text-center w-4/6 text-perso6">LES AVANTAGES KLIVIO</h2>
-                    <ul class="flex flex-col list-disc justify-center h-full w-3/5 gap-3.5 text-xl">
+            <div class="flex flex-col sm:flex-row p-6 bg-perso5/20 rounded-2xl mt-10 sm:mt-36 h-auto sm:h-[70dvh]">
+                <div class="flex flex-col items-center w-full sm:w-3/5 shrink-0">
+                    <h2 class="font-['Archivo_Black'] text-4xl sm:text-7xl text-center w-full sm:w-4/6 text-perso6">LES AVANTAGES KLIVIO</h2>
+                    <ul class="flex flex-col list-disc justify-center h-full w-full sm:w-3/5 gap-3.5 text-xl">
                         <li>Suivi de sa progression</li>
                         <li>Exercices et QCM pour la mise en pratique</li>
                         <li>Possibilités de télécharger/imprimer les formations</li>
@@ -268,15 +268,15 @@
                         <li>Espaces d'échanges dédiés pour poser ses questions sur les formations</li>
                     </ul>
                 </div>
-                <div class="w-2/5 grid items-center"><img class="rounded-2xl border-4 border-perso6" src="maquette/avantages.png" alt="Photo d'une femme souriante assise sur un bureau entrain d'utiliser un ordinateur"></div>
+                <div class="w-full sm:w-2/5 grid items-center"><img class="rounded-2xl border-4 border-perso6" src="maquette/avantages.png" alt="Photo d'une femme souriante assise sur un bureau entrain d'utiliser un ordinateur"></div>
             </div>
         </section>
         <section id="container-créez">
-            <div class="flex p-6 bg-perso5/20 rounded-2xl mt-6 h-[70dvh]">
-                <div class="w-2/5 grid items-center"><img class="rounded-2xl border-4 border-perso6 " src="maquette/become-author.png" alt="Photo de vue de dessus d'un bureau où une personne prends des notes dans un cahier en regardant sur son ordinateur une formation vidéos"></div>
-                <div class="flex flex-col items-center w-3/5">
-                    <h2 class="font-['Archivo_Black'] text-7xl text-center w-4/6 text-perso6">CRÉEZ VOS FORMATIONS AVEC KLIVIO</h2>
-                    <ul class="flex flex-col list-disc justify-center h-full w-3/5 gap-3.5 text-xl">
+            <div class="flex flex-col sm:flex-row p-6 bg-perso5/20 rounded-2xl mt-6 h-auto sm:h-[70dvh]">
+                <div class="order-2 w-full sm:w-2/5 grid items-center"><img class="rounded-2xl border-4 border-perso6 " src="maquette/become-author.png" alt="Photo de vue de dessus d'un bureau où une personne prends des notes dans un cahier en regardant sur son ordinateur une formation vidéos"></div>
+                <div class="flex flex-col items-center w-full sm:w-3/5">
+                    <h2 class="font-['Archivo_Black'] text-4xl sm:text-7xl text-center w-full sm:w-4/6 text-perso6">CRÉEZ VOS FORMATIONS AVEC KLIVIO</h2>
+                    <ul class="flex flex-col list-disc justify-center h-full w-full sm:w-3/5 gap-3.5 text-xl">
                         <li>Commission unique, au pourcentage sur les ventes</li>
                         <li>Mise en avant sur la plateforme</li>
                         <li>Contrôle total sur le cours: contenu, prix</li>
@@ -290,10 +290,10 @@
                 </div>
             </div>
         </section>
-        <div class="grid grid-cols-2 p-6 mt-36 gap-12">
+        <div class="grid grid-cols-1 sm:grid-cols-2 p-6 mt-36 gap-12">
             <section class=" rounded-2xl p-6 border-2 border-perso7 bg-perso5/20 dark:bg-none">
                 <div class="inner">
-                    <h2 class="font-['Archivo_Black'] text-7xl text-center mb-6 text-perso7">À PROPOS DE KLIVIO</h2>
+                    <h2 class="font-['Archivo_Black'] text-4xl sm:text-7xl text-center mb-6 text-perso7">À PROPOS DE KLIVIO</h2>
                     <p class="text-base/7">Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre
                     approche éducative. Nous nous engageons à assurer une rémunération
                     équitable pour les créateurs de contenu, reconnaissant la qualité de leur
@@ -310,12 +310,12 @@
                 <img src="maquette/logo.png" alt="Lode de KLIVIO">
             </div>
         </div>
-        <section class="mt-36">
+        <section class="mt-4 sm:mt-36">
             <div class="p-6 flex flex-col items-center w-full">
-                <form method="post" class="w-full flex flex-col items-center gap-12">
-                    <h2 class="font-['Archivo_Black'] text-center text-7xl font-[] text-perso6">NOUS CONTACTER</h2>
+                <form method="post" class="w-full flex flex-col items-center gap-6 sm:gap-12">
+                    <h2 class="font-['Archivo_Black'] text-center text-4xl sm:text-7xl font-[] text-perso6">NOUS CONTACTER</h2>
                     <div id="trait"></div>
-                    <div class="grid grid-cols-2 gap-12 w-full mt-12">
+                    <div class="grid grid-cols-2 gap-12 w-full mt-0 sm:mt-12">
                         <input class="border-2 border-perso6 rounded-xl p-2" required type="text" placeholder="Nom">
                         <input class="border-2 border-perso6 rounded-xl p-2" required type="email" name="email" placeholder="Email">
                     </div>
@@ -326,12 +326,12 @@
         </section>
         <div id="bandeau"></div>
     </main>
-    <footer class="bg-perso5/10 border-t-4 border-perso7 p-6 pt-24 mt-12">
+    <footer class="bg-perso5/10 border-t-4 border-perso7 p-6 pt-6 sm:pt-24 mt-12">
         <div class="grid grid-rows-3 gap-0">
-            <div class="row-start-1 grid grid-cols-3 ">
-                <img class="col-start-1 w-1/3" src="maquette/logo.png" alt="Logo de KLIVIO">
-                <div class="col-start-2 w1/3 grid grid-cols-2">
-                    <div class="col-start-1" id="container-mentions-legales">
+            <div class="row-start-1 grid grid-cols-1 sm:grid-cols-3 grid-rows-3 sm:grid-rows-1 h-fit items-center">
+                <img class="col-start-1 w-full sm:w-1/3" src="maquette/logo.png" alt="Logo de KLIVIO">
+                <div class="col-start-1 sm:col-start-2 row-start-2 sm:row-start-1 w-full grid grid-cols-1 sm:grid-cols-2 grid-rows-2 sm:grid-rows-1 text-4xl">
+                    <div class="col-start-1 text-center sm:text-start" id="container-mentions-legales">
                         <h3 class="text-2xl">Mentions légales</h3>
                         <ul class="mt-3 text-base/7">
                             <li>CGU</li>
@@ -340,7 +340,7 @@
                             <li>Contact</li>
                         </ul>
                     </div>
-                    <div class="col-start-2" id="container-coordonnées">
+                    <div class="col-start-1 sm:col-start-2 row-start-2 sm:row-start-1 text-center sm:text-start" id="container-coordonnées">
                         <h3 class="text-2xl">Coordonnées</h3>
                         <ul class="mt-3 text-base/10">
                             <li class="text-base/5">1 place de république,<br> 75003 Paris</li>
@@ -349,7 +349,7 @@
                         </ul>
                     </div>
                 </div>
-                <div class="col-start-3 w-1/3 flex flex-col items-end">
+                <div class="col-start-1 sm:col-start-3 row-start-3 sm:row-start-1 w-full sm:w-1/3 flex flex-col justify-self-end sm:items-end gap-0 sm:gap-6 text-xl sm:text-5xl">
                     <button class="cursor-pointer">Connexion</button>
                     <button class="cursor-pointer">Inscription</button>
                 </div>
